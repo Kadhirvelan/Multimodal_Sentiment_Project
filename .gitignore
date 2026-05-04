@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+detection_log.csv
+yolov8n.pt
+.env
